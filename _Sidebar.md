@@ -1,0 +1,3 @@
+- [Rotas da API](https://github.com/moliveira99/trabalho-fs24a/wiki/Rotas-da-API)
+- [Como usar?](https://github.com/moliveira99/trabalho-fs24a/wiki/%F0%9F%93%96Como-Usar%3F)
+- [Estrutura do Projeto](https://github.com/moliveira99/trabalho-fs24a/wiki/%F0%9F%97%82%EF%B8%8FEstrutura-do-Projeto)
