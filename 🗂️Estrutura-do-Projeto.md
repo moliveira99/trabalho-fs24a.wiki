@@ -1,5 +1,3 @@
-# 🗂️Estrutura do Projeto
-
 ```plaintext
 Atarefado/
 ├── controllers/
